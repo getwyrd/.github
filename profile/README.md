@@ -27,9 +27,9 @@ We hold ourselves to three rules:
 
 | Layer | Project | Role | Status |
 | --- | --- | --- | --- |
-| Identity | **Vord** | A scaled identity system | Coming soon |
+| Identity | **Vord** | A scaled identity system | Planning |
 | Storage | [**Wyrd**](https://github.com/getwyrd/wyrd) | Distributed file storage. Every write commits as one indivisible act. Rust, Apache-2.0. | Building; not yet deployable |
-| Substrate | **Brunn** | A strictly serializable, transactional key-value store. Its transaction protocol is a published, conformance-tested specification. | Coming soon |
+| Substrate | **Brunn** | A strictly serializable, transactional key-value store. Its transaction protocol is a published, conformance-tested specification. | Planning |
 
 Read the architecture, decisions and governance at [getwyrd.dev](https://getwyrd.dev).
 
