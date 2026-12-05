@@ -2,40 +2,62 @@
 
 > **What is written, stays written.**
 
-We build infrastructure where correctness is the main feature. That means storage
-whose writes are atomic and checked under deterministic simulation, and tools that
-let models suggest actions while deterministic checks and a human make the final call.
+## Own your stack
 
-Website: [getwyrd.dev](https://getwyrd.dev)
+getwyrd builds a **sovereign infrastructure stack**: identity, storage and the
+transactional layer beneath them, all open source, self-hostable, and owned outright by
+whoever runs it.
 
-## Projects
+No vendor holds the keys, no service you can't run yourself sits on the critical path,
+and no license can be pulled out from under you.
 
-| Project | What it is | Status |
-| --- | --- | --- |
-| [**wyrd**](https://github.com/getwyrd/wyrd) | Distributed file storage with atomic writes. It scales from one binary to a multi-region fleet. Rust, Apache-2.0. | Early: single-process slice works; not yet deployable |
-| [**nl-shell**](https://github.com/getwyrd/nl-shell) | A natural-language shell for Ubuntu 26.04. A small local model proposes commands, a deterministic policy gate checks them, and you confirm anything that changes the system. No cloud, no telemetry. | Early development |
-| [**bashwalker**](https://github.com/getwyrd/bashwalker) | Takes a bash command line and returns proven facts about each simple command. It is a fail-closed tree-sitter-bash walker, extracted from nl-shell. | 0.1.5 on PyPI |
+We hold ourselves to three rules:
 
-## How we work: the PDCA quality cycle
+1. **Sovereignty first.** Every part runs on your own hardware, from one binary on a laptop
+   to a multi-region fleet. A sovereign system is only as sovereign as its weakest
+   dependency, so we judge dependencies by their license and their control, not only by
+   their technical merit.
+2. **Pluggable at every seam.** Coordination, metadata, chunk storage, deployment and
+   telemetry each sit behind narrow interfaces. Any part can be replaced, including ours.
+3. **Correctness is the feature.** Infrastructure you depend on has to be provably right.
+   We write specifications, publish our decisions, and test under deterministic simulation,
+   so every bug reproduces from a seed.
 
-Contributions to our projects go through a **Plan · Do · Check · Act** cycle.
-A deterministic driver controls each step. Models write the brief, the patch and an
-advisory review. A human signs off before anything is published, and only humans
-mark a pull request ready or merge it.
+## The stack
 
-| Cycle instance | Drives |
-| --- | --- |
-| [nl-shell-pdca](https://github.com/getwyrd/nl-shell-pdca) | Contributions to nl-shell |
-| [wyrd-pdca](https://github.com/getwyrd/wyrd-pdca) | Wyrd, wrapping its `cargo xtask` gates |
+| Layer | Project | Role | Status |
+| --- | --- | --- | --- |
+| Identity | **Vord** | A scaled identity system | Coming soon |
+| Storage | [**Wyrd**](https://github.com/getwyrd/wyrd) | Distributed file storage. Every write commits as one indivisible act. Rust, Apache-2.0. | Building; not yet deployable |
+| Substrate | **Brunn** | A strictly serializable, transactional key-value store. Its transaction protocol is a published, conformance-tested specification. | Coming soon |
 
-## Upstream work
+Read the architecture, decisions and governance at [getwyrd.dev](https://getwyrd.dev).
 
-We also contribute to [TiKV](https://github.com/tikv). Our
-[client-rust](https://github.com/getwyrd/client-rust) fork carries pull requests sent
-to `tikv/client-rust`, and [client-rust-test](https://github.com/getwyrd/client-rust-test)
-is the harness that tests them.
+## Tools we build along the way
 
-## Contributing
+Sovereignty applies to tooling too: local, open, and with a human in control.
 
-All our public repositories share one [contributing guide](https://github.com/getwyrd/.github/blob/main/CONTRIBUTING.md).
-In short: open an issue first, and link it from your pull request.
+- [**nl-shell**](https://github.com/getwyrd/nl-shell) is a natural-language shell for
+  Ubuntu 26.04. A local model proposes commands, a deterministic policy gate checks them,
+  and you confirm anything that changes the system. It needs no cloud, no API keys and
+  no telemetry.
+- [**bashwalker**](https://github.com/getwyrd/bashwalker) takes a bash command line and
+  returns proven facts about each simple command. It fails closed. Extracted from
+  nl-shell; [on PyPI](https://pypi.org/project/bashwalker/).
+- **PDCA quality cycles** ([nl-shell-pdca](https://github.com/getwyrd/nl-shell-pdca),
+  [wyrd-pdca](https://github.com/getwyrd/wyrd-pdca)) drive contributions with a
+  deterministic Plan · Do · Check · Act driver. Models draft the work, and a human signs
+  off before anything is published or merged.
+
+## Upstream
+
+We build on open foundations, so we contribute back to them. Our
+[client-rust](https://github.com/getwyrd/client-rust) fork carries pull requests sent to
+[TiKV](https://github.com/tikv)'s `client-rust`, tested by
+[client-rust-test](https://github.com/getwyrd/client-rust-test).
+
+## Join in
+
+Contributions are welcome under one shared
+[contributing guide](https://github.com/getwyrd/.github/blob/main/CONTRIBUTING.md):
+open an issue first, then link it from your pull request.
