@@ -5,6 +5,10 @@ Thanks for wanting to help. These rules apply to all public repositories under
 and [getwyrd](https://github.com/getwyrd). A project can add stricter rules in
 its own `CONTRIBUTING.md`. Where it does, the project's rules win.
 
+In getwyrd repositories, everyone who takes part follows the
+[Code of Conduct](CODE_OF_CONDUCT.md), and decisions are made as described in
+[GOVERNANCE.md](GOVERNANCE.md). A project can add its own governance addendum.
+
 ## Talk first, then code
 
 For anything beyond a small fix, open an issue (or comment on an existing one)
