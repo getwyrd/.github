@@ -61,3 +61,9 @@ We build on open foundations, so we contribute back to them. Our
 Contributions are welcome under one shared
 [contributing guide](https://github.com/getwyrd/.github/blob/main/CONTRIBUTING.md):
 open an issue first, then link it from your pull request.
+
+Every getwyrd project follows the same [governance](https://github.com/getwyrd/.github/blob/main/GOVERNANCE.md)
+and [Code of Conduct](https://github.com/getwyrd/.github/blob/main/CODE_OF_CONDUCT.md).
+Each project has its own maintainers and architecture board, and a project can add its
+own rules in a governance addendum. Questions about governance or conduct go to
+**policy@getwyrd.dev**.
