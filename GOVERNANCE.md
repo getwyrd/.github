@@ -35,7 +35,8 @@ Participation is a ladder of four levels. You earn each level from the one below
 Higher levels carry more authority and more responsibility. All of them rest on the same
 basis: contributions under the project's license with DCO sign-off (see
 [CONTRIBUTING.md](CONTRIBUTING.md)). The architecture board (further below) is **not** a
-level on this ladder. It is a body drawn from the maintainers.
+level on this ladder. The project's maintainers elect its members, who may come from
+any level.
 
 | Level | In one line | GitHub mapping |
 |-------|-------------|----------------|
